@@ -53,31 +53,12 @@ st.markdown("""
         justify-content: center !important;
     }
 
-    /* Larger, pill-styled tabs */
-    div[data-baseweb="tab-list"] {
-        background: #E2E8F0;
-        padding: 0.35rem;
-        border-radius: 12px;
-        gap: 0.35rem;
-        width: fit-content;
-        border-bottom: none !important;
-    }
-    button[data-baseweb="tab"] {
-        padding: 0.5rem 1.25rem !important;
-        border-radius: 9px !important;
-        color: #334155 !important;
-        background: transparent !important;
-    }
-    button[data-baseweb="tab"][aria-selected="true"] {
-        background: #FFFFFF !important;
-        color: #0F766E !important;
-        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
-    }
+    /* Larger, clearer underline tabs */
+    div[data-baseweb="tab-list"] { gap: 1.5rem; }
     button[data-baseweb="tab"] p, button[data-baseweb="tab"] div {
-        font-size: 1.12rem !important;
-        font-weight: 700 !important;
+        font-size: 1.2rem !important;
+        font-weight: 650 !important;
     }
-    div[data-baseweb="tab-highlight"] { display: none !important; }
 
     /* Card containers */
     div[data-testid="stVerticalBlockBorderWrapper"] {
