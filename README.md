@@ -1,5 +1,6 @@
 # ⚡ TransfoCare AI — Transformer DGA Diagnostic & Decision-Support System
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-transfocare--ai.streamlit.app-0F766E?logo=streamlit&logoColor=white)](https://transfocare-ai.streamlit.app)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![XGBoost](https://img.shields.io/badge/ML-XGBoost-0F766E)](https://xgboost.readthedocs.io/)
