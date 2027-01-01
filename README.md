@@ -1,15 +1,15 @@
-# ⚡ TransfoCare AI — Transformer DGA Diagnostic & Decision-Support System
+<div align="center">
 
-[![Live App](https://img.shields.io/badge/Live%20Demo-transfocare--ai.streamlit.app-0F766E?logo=streamlit&logoColor=white)](https://transfocare-ai.streamlit.app)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![XGBoost](https://img.shields.io/badge/ML-XGBoost-0F766E)](https://xgboost.readthedocs.io/)
-[![Standards](https://img.shields.io/badge/Standards-IEEE%20C57.104%20%7C%20IEC%2060599%20%7C%20Duval%201-1E293B)](#standards--domain-rules)
-[![Tests](https://img.shields.io/badge/Tests-27%20Passing-16A34A)](#testing)
+# ⚡ TransfoCare AI — Transformer DGA Diagnostic System
 
-> [!TIP]
-> ### 🌐 Live Web App: [https://transfocare-ai.streamlit.app](https://transfocare-ai.streamlit.app)
-> [![Open Live App](https://img.shields.io/badge/LAUNCH%20LIVE%20APP-%20transfocare--ai.streamlit.app-0F766E?style=for-the-badge&logo=streamlit&logoColor=white)](https://transfocare-ai.streamlit.app)
+[![Live App](https://img.shields.io/badge/LIVE_DEMO-TRANSFOCARE--AI.STREAMLIT.APP-0F766E?style=for-the-badge&logo=streamlit&logoColor=white)](https://transfocare-ai.streamlit.app)
+[![Python](https://img.shields.io/badge/PYTHON-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/STREAMLIT-UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![XGBoost](https://img.shields.io/badge/XGBOOST-ML-0F766E?style=for-the-badge)](https://xgboost.readthedocs.io/)
+[![Standards](https://img.shields.io/badge/IEEE_C57.104_%7C_IEC_60599-DUVAL_1-1E293B?style=for-the-badge)](#fault-classes--domain-standards)
+[![Tests](https://img.shields.io/badge/TESTS-27_PASSING-16A34A?style=for-the-badge)](#2-run-tests-train--launch)
+
+</div>
 
 **TransfoCare AI** is a Dissolved Gas Analysis (DGA) decision-support application for power transformers. It combines an **XGBoost** multi-class fault classifier with classical engineering standards (**IEEE C57.104-2008**, **Duval Triangle 1**, and **IEC 60599 gas ratios**) behind a safety **Trust Gate** so engineers get transparent, explainable diagnostics rather than black-box guesses.
 
