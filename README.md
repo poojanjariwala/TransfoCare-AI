@@ -7,6 +7,10 @@
 [![Standards](https://img.shields.io/badge/Standards-IEEE%20C57.104%20%7C%20IEC%2060599%20%7C%20Duval%201-1E293B)](#standards--domain-rules)
 [![Tests](https://img.shields.io/badge/Tests-27%20Passing-16A34A)](#testing)
 
+> [!TIP]
+> ### 🌐 Live Web App: [https://transfocare-ai.streamlit.app](https://transfocare-ai.streamlit.app)
+> [![Open Live App](https://img.shields.io/badge/LAUNCH%20LIVE%20APP-%20transfocare--ai.streamlit.app-0F766E?style=for-the-badge&logo=streamlit&logoColor=white)](https://transfocare-ai.streamlit.app)
+
 **TransfoCare AI** is a Dissolved Gas Analysis (DGA) decision-support application for power transformers. It combines an **XGBoost** multi-class fault classifier with classical engineering standards (**IEEE C57.104-2008**, **Duval Triangle 1**, and **IEC 60599 gas ratios**) behind a safety **Trust Gate** so engineers get transparent, explainable diagnostics rather than black-box guesses.
 
 > **Decision Support Only:** TransfoCare AI is not validated on live field data. A qualified electrical engineer must verify results before taking maintenance or outage actions.
